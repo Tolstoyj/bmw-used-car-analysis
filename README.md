@@ -59,7 +59,7 @@ BMW Used Car Market Analysis Dataset/
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/bmw-used-car-analysis.git
+git clone https://github.com/Tolstoyj/bmw-used-car-analysis.git
 cd bmw-used-car-analysis
 ```
 
@@ -129,7 +129,7 @@ This EDA project was created as a comprehensive analysis of the BMW used car mar
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/YOUR_USERNAME/bmw-used-car-analysis/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Tolstoyj/bmw-used-car-analysis/issues).
 
 ## 📄 License
 
